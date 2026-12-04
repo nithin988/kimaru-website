@@ -8,6 +8,7 @@ import { Marquee } from './Marquee';
 import { ScrollProgress } from './motion';
 
 const links = [
+  ['Home', HOME_URL],
   ['Product', PRODUCT_URL],
   ['Solutions', SOLUTIONS_URL],
   ['Results', RESULTS_URL],

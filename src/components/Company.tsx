@@ -1,4 +1,4 @@
-import { ArrowRight, BadgeCheck, Eye, Users, MapPin, Phone, Scale, ShieldCheck, Target } from 'lucide-react';
+import { ArrowRight, BadgeCheck, Eye, Users, MapPin, Building2, Phone, Scale, ShieldCheck, Target } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { CONTACT_URL, Button, Container, Eyebrow, Section, SectionHead, asset } from './ui';
 import { Reveal } from './motion';
@@ -11,7 +11,7 @@ const people = [
     bio: 'Works with customers, partners and the market to find recurring decisions where clearer choices and measurable outcomes can create business value.',
   },
   {
-    name: 'Dr. Hareesh Nambiar', role: 'Cofounder and CTO', photo: 'team/hareesh.png',
+    name: 'Dr. Hareesh Nambiar', role: 'Cofounder and CTO', photo: 'team/hareesh.jpg',
     bio: "Leads the platform and contributes to Kimaru's patent work on Decision Intelligence.",
   },
 ];
@@ -142,6 +142,7 @@ const reach = [
   { icon: MapPin, v: '1606 Headway Cir STE 9718, Austin, TX 78754', href: 'https://www.google.com/maps/search/?api=1&query=1606+Headway+Cir+STE+9718+Austin+TX+78754' },
   { icon: Phone, v: '+1 737 377 1477', href: 'tel:+17373771477' },
   { icon: Users, v: 'Kimaru AI on LinkedIn', href: 'https://www.linkedin.com/company/kimaru-ai/' },
+  { icon: Building2, v: 'Branch office: 2-15-11 Nakakasai, Edogawa City, Tokyo, Japan 134-0083', href: 'https://www.google.com/maps/search/?api=1&query=2-15-11+Nakakasai+Edogawa+City+Tokyo+134-0083' },
 ];
 
 export function Facts() {

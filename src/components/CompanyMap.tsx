@@ -39,9 +39,10 @@ export function CompanyMap({ bare }: { bare?: boolean }) {
           {/* Japan */}
           <g transform={`translate(${japan[0]} ${japan[1]})`}>
             <circle r="5" className="fill-card stroke-brand" strokeWidth="2" />
-            <g transform="translate(-70 -38)">
-              <rect width="150" height="26" rx="13" className="fill-card stroke-border" />
-              <text x="75" y="17" textAnchor="middle" className="fill-primary text-[12px] font-bold">Japan · where we met</text>
+            <g transform="translate(-75 -52)">
+              <rect width="160" height="40" rx="14" className="fill-card stroke-border" />
+              <text x="80" y="17" textAnchor="middle" className="fill-primary text-[12px] font-bold">Japan · where we met</text>
+              <text x="80" y="31" textAnchor="middle" className="fill-muted-foreground text-[9.5px] font-semibold">Tokyo, Japan · office</text>
             </g>
           </g>
 

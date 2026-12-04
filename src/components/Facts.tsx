@@ -65,7 +65,7 @@ export function WhyNow() {
 
 const founders = [
   { name: 'Evan Burkosky', role: 'Cofounder and CEO', photo: 'team/evan.png', note: 'Leads the company and customer relationships.' },
-  { name: 'Dr. Hareesh Nambiar', role: 'Cofounder and CTO', photo: 'team/hareesh.png', note: 'Leads the platform. Patent work on decision intelligence.' },
+  { name: 'Dr. Hareesh Nambiar', role: 'Cofounder and CTO', photo: 'team/hareesh.jpg', note: 'Leads the platform. Patent work on decision intelligence.' },
 ];
 
 export function Team() {
